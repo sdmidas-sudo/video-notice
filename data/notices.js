@@ -1,5 +1,5 @@
 window.NOTICE_DATA = {
-  "updatedAt": "2026-12-19T05:03:59.832627+00:00",
+  "updatedAt": "2026-12-20T04:54:48.852667+00:00",
   "keywords": {
     "바우처": [
       "영상",
@@ -34,9 +34,10 @@ window.NOTICE_DATA = {
     },
     {
       "name": "현대홈쇼핑 입찰/공지",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "url": "https://company.hmall.com/news/news_notice.html"
+      "url": "https://company.hmall.com/news/news_notice.html",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "나라장터",

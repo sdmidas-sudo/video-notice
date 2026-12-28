@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:38:55.400251+00:00",
+  "updatedAt": "2026-12-28T06:17:02.533284+00:00",
   "keywords": {
     "바우처": [
       "영상",
@@ -34,9 +34,10 @@
     },
     {
       "name": "현대홈쇼핑 입찰/공지",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "url": "https://company.hmall.com/news/news_notice.html"
+      "url": "https://company.hmall.com/news/news_notice.html",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "나라장터",
